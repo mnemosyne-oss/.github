@@ -10,10 +10,6 @@ Mnemosyne is a zero‑dependency, sub‑millisecond AI memory system for Hermes 
 
 - [**mnemosyne**](https://github.com/mnemosyne-oss/mnemosyne) – Core memory library and Hermes provider.
 - [**mnemosyne-docs**](https://github.com/mnemosyne-oss/mnemosyne-docs) – Documentation site.
-- [**mnemosyne-website**](https://github.com/mnemosyne-oss/mnemosyne-website) – Marketing site and landing page.
-- [**mnemosyne-ops**](https://github.com/mnemosyne-oss/mnemosyne-ops) – Operational tooling, deployment scripts, and monitoring.
-- [**mnemosyne-discord-bot**](https://github.com/mnemosyne-oss/mnemosyne-discord-bot) – Discord integration for memory queries.
-- [**mnemosyne-hermes-provider**](https://github.com/mnemosyne-oss/mnemosyne-hermes-provider) – Hermes‑specific adapter and tooling.
 
 ## Getting Started
 
